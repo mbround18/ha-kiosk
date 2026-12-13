@@ -25,8 +25,8 @@ jobs:
     name: firmware-core (host tests)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: mbround18/paws/actions/paws-up@main
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: mbround18/paws/actions/paws-up@4ae194a691617208ffcc8c1398d27c0db6e74566 # main
       - name: paws ci --toolchain rust
         working-directory: firmware-core
         run: paws ci --toolchain rust
@@ -35,8 +35,8 @@ jobs:
     name: firmware (ESP32-P4 build)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: mbround18/paws/actions/paws-up@main
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: mbround18/paws/actions/paws-up@4ae194a691617208ffcc8c1398d27c0db6e74566 # main
       # Builds the real esp-idf-svc/embuild target (fmt -> clippy -> build) against paws's
       # dedicated esp32 builder image, plus - via its host-testable-sibling auto-detection -
       # re-runs firmware-core's own test suite in that same pipeline, since `firmware-core` is
