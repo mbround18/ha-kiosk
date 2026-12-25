@@ -25,8 +25,8 @@ jobs:
     name: Build and publish firmware release
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: mbround18/paws/actions/paws-up@main
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: mbround18/paws/actions/paws-up@c219e9fb10ceb891e3c6a085cfeeffe238e739e9 # main
       - name: paws ci --toolchain esp32 --publish-artifacts
         working-directory: firmware
         env:
